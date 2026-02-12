@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Samaa</h1>
+<h3 align="center">A passionate Data Analyst</h3>
 
-<!--
-**SamaaAAhmed2/SamaaAAhmed2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D](https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D)
 
-Here are some ideas to get you started:
+- 📝 I regularly write articles on [https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D](https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me **samaaa.bakr@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/samaa abu bakr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="samaa abu bakr" height="30" width="40" /></a>
+<a href="https://fb.com/samaa a ahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="samaa a ahmed" height="30" width="40" /></a>
+<a href="https://instagram.com/samaa_a.bakr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="samaa_a.bakr" height="30" width="40" /></a>
+<a href="https://discord.gg/samaa9210" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="samaa9210" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
