@@ -14,21 +14,6 @@ Currently focused on tourism, hospitality, and e-commerce data — excited to br
 ---
 
 
-### 🔥 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=samaa&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" width="48%"/>
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=samaa&theme=radical&hide_border=true" alt="Streak Stats" width="48%"/>
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samaa&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" width="48%"/>
-</div>
-
----
-
 
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D](https://www.linkedin.com/in/samaa-abu-bakr-68045b257/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BC2ykBy%2F7Tj6WpHO%2FL46n5w%3D%3D)
