@@ -13,25 +13,6 @@ Currently focused on tourism, hospitality, and e-commerce data — excited to br
 
 ---
 
-### 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-</div>
-
-<div align="center">
-  <br>
-  <img src="https://img.shields.io/badge/Statistics & A_B_Testing-007ACC?style=for-the-badge&logoColor=white" alt="Statistics"/>
-  <img src="https://img.shields.io/badge/Data_Visualization-FF6F61?style=for-the-badge&logoColor=white" alt="Visualization"/>
-  <img src="https://img.shields.io/badge/ETL_Processes-4CAF50?style=for-the-badge&logoColor=white" alt="ETL"/>
-</div>
-
----
 
 ### 🔥 GitHub Stats & Activity
 
